@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Suzzy Royal</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&amp;family=Cormorant+Garamond:wght@600;700&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="customer/style.css">
+    <script src="shared/vendor/lucide.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+    <script src="data/demo-data.js" defer></script>
+    <script src="customer/script.js" defer></script>
+</head>
+<body data-page="home">
+    <div data-component="/customer/components/backdrop.html" style="display: contents;">
+<div class="mandala-side mandala-left">
+    <div class="animate-mandala">
+        <svg viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <radialGradient id="goldGradient-left">
+                    <stop offset="0%" style="stop-color: #f4e5b0;
+                            stop-opacity: 0.8px;">
+                    </stop>
+                    <stop offset="50%" style="stop-color: #d4af37;
+                            stop-opacity: 0.5px;">
+                    </stop>
+                    <stop offset="100%" style="stop-color: #b8941f;
+                            stop-opacity: 0.2px;">
+                    </stop>
+                </radialGradient>
+            </defs>
+            <circle cx="100" cy="200" r="95" fill="none" stroke="url(#goldGradient-left)" stroke-width="2">
+            </circle>
+            <circle cx="100" cy="200" r="85" fill="none" stroke="url(#goldGradient-left)" stroke-width="1.5">
+            </circle>
+            <circle cx="100" cy="200" r="75" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </circle>
+            <g fill="url(#goldGradient-left)">
+                <polygon points="100,105 105,115 115,115 107,122 110,132 100,125 90,132 93,122 85,115 95,115">
+                </polygon>
+                <polygon points="100,295 105,285 115,285 107,278 110,268 100,275 90,268 93,278 85,285 95,285">
+                </polygon>
+                <polygon points="10,200 20,205 20,215 27,207 37,210 30,200 37,190 27,193 20,185 20,195">
+                </polygon>
+                <polygon points="190,200 180,205 180,215 173,207 163,210 170,200 163,190 173,193 180,185 180,195">
+                </polygon>
+            </g>
+            <circle cx="100" cy="200" r="60" fill="none" stroke="url(#goldGradient-left)" stroke-width="1.5">
+            </circle>
+            <circle cx="100" cy="200" r="50" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </circle>
+            <circle cx="100" cy="200" r="40" fill="none" stroke="url(#goldGradient-left)" stroke-width="0.8">
+            </circle>
+            <circle cx="100" cy="120" r="3" fill="url(#goldGradient-left)">
+            </circle>
+            <circle cx="100" cy="280" r="3" fill="url(#goldGradient-left)">
+            </circle>
+            <circle cx="20" cy="200" r="3" fill="url(#goldGradient-left)">
+            </circle>
+            <circle cx="180" cy="200" r="3" fill="url(#goldGradient-left)">
+            </circle>
+            <ellipse cx="100" cy="150" rx="8" ry="15" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="100" cy="250" rx="8" ry="15" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="50" cy="200" rx="15" ry="8" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="150" cy="200" rx="15" ry="8" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </ellipse>
+            <circle cx="100" cy="200" r="20" fill="none" stroke="url(#goldGradient-left)" stroke-width="2">
+            </circle>
+            <circle cx="100" cy="200" r="10" fill="url(#goldGradient-left)">
+            </circle>
+        </svg>
+    </div>
+</div>
+<div class="mandala-side mandala-right">
+    <div class="animate-mandala-reverse">
+        <svg viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <radialGradient id="goldGradient-right">
+                    <stop offset="0%" style="stop-color: #f4e5b0;
+                            stop-opacity: 0.8px;">
+                    </stop>
+                    <stop offset="50%" style="stop-color: #d4af37;
+                            stop-opacity: 0.5px;">
+                    </stop>
+                    <stop offset="100%" style="stop-color: #b8941f;
+                            stop-opacity: 0.2px;">
+                    </stop>
+                </radialGradient>
+            </defs>
+            <circle cx="100" cy="200" r="95" fill="none" stroke="url(#goldGradient-right)" stroke-width="2">
+            </circle>
+            <circle cx="100" cy="200" r="85" fill="none" stroke="url(#goldGradient-right)" stroke-width="1.5">
+            </circle>
+            <circle cx="100" cy="200" r="75" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </circle>
+            <g fill="url(#goldGradient-right)">
+                <polygon points="100,105 105,115 115,115 107,122 110,132 100,125 90,132 93,122 85,115 95,115">
+                </polygon>
+                <polygon points="100,295 105,285 115,285 107,278 110,268 100,275 90,268 93,278 85,285 95,285">
+                </polygon>
+                <polygon points="10,200 20,205 20,215 27,207 37,210 30,200 37,190 27,193 20,185 20,195">
+                </polygon>
+                <polygon points="190,200 180,205 180,215 173,207 163,210 170,200 163,190 173,193 180,185 180,195">
+                </polygon>
+            </g>
+            <circle cx="100" cy="200" r="60" fill="none" stroke="url(#goldGradient-right)" stroke-width="1.5">
+            </circle>
+            <circle cx="100" cy="200" r="50" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </circle>
+            <circle cx="100" cy="200" r="40" fill="none" stroke="url(#goldGradient-right)" stroke-width="0.8">
+            </circle>
+            <circle cx="100" cy="120" r="3" fill="url(#goldGradient-right)">
+            </circle>
+            <circle cx="100" cy="280" r="3" fill="url(#goldGradient-right)">
+            </circle>
+            <circle cx="20" cy="200" r="3" fill="url(#goldGradient-right)">
+            </circle>
+            <circle cx="180" cy="200" r="3" fill="url(#goldGradient-right)">
+            </circle>
+            <ellipse cx="100" cy="150" rx="8" ry="15" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="100" cy="250" rx="8" ry="15" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="50" cy="200" rx="15" ry="8" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="150" cy="200" rx="15" ry="8" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </ellipse>
+            <circle cx="100" cy="200" r="20" fill="none" stroke="url(#goldGradient-right)" stroke-width="2">
+            </circle>
+            <circle cx="100" cy="200" r="10" fill="url(#goldGradient-right)">
+            </circle>
+        </svg>
+    </div>
+</div>
+<div style="position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+        pointer-events: none;">
+</div>
+</div>
+    <div data-component="/customer/components/navbar.html" style="display: contents;">
+<template id="navbar-account-template">
+    <nav class="navbar">
+        <a href="index.html" class="navbar-logo" data-on-click="() =&gt; { setIsOpen(false) setIsAccountOpen(false) }">
+            <div class="logo-circle">
+                <img src="images/logo.png" alt="SuzzyRoyal" width="40" height="40" style="object-fit: cover;">
+            </div>
+        </a>
+        <ul class="navbar-links">
+            <li>
+                <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                    Home
+                </button>
+            </li>
+            <li>
+                <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                    Features
+                </button>
+            </li>
+            <li>
+                <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                    About
+                </button>
+            </li>
+            <li class="navbar-account-item">
+                <div class="navbar-account">
+                    <button type="button" class="navbar-account-button active" data-on-click="() =&gt; setIsAccountOpen( (current) =&gt; !current )" aria-expanded="true" aria-haspopup="menu">
+                        <span class="navbar-account-avatar">
+                            <i data-lucide="user-round" width="16" height="16" stroke-width="2">
+                            </i>
+                        </span>
+                        <span class="navbar-account-name">
+                            Demo Customer
+                        </span>
+                        <i class="navbar-chevron-open" data-lucide="chevron-down" width="14" height="14" stroke-width="2">
+                        </i>
+                    </button>
+                    <div class="navbar-account-dropdown" role="menu">
+                        <div class="navbar-account-info">
+                            <div class="navbar-dropdown-avatar">
+                                <i data-lucide="user-round" width="19" height="19" stroke-width="2">
+                                </i>
+                            </div>
+                            <div>
+                                <strong>
+                                    Demo Customer
+                                </strong>
+                                <span>
+                                    customer@suzzyroyal.test
+                                </span>
+                            </div>
+                        </div>
+                        <div class="navbar-dropdown-divider">
+                        </div>
+                        <a href="customer/profile.html" class="navbar-dropdown-link" role="menuitem" data-on-click="() =&gt; setIsAccountOpen(false)">
+                            <i data-lucide="user-round" width="16" height="16" stroke-width="2">
+                            </i>
+                            <span>
+                                My Profile
+                            </span>
+                        </a>
+                        <a href="customer/my-orders.html" class="navbar-dropdown-link" role="menuitem" data-on-click="() =&gt; setIsAccountOpen(false)">
+                            <i data-lucide="package" width="16" height="16" stroke-width="2">
+                            </i>
+                            <span>
+                                My Orders
+                            </span>
+                        </a>
+                        <div class="navbar-dropdown-divider">
+                        </div>
+                        <button type="button" class="navbar-dropdown-link navbar-dropdown-logout" data-on-click="handleLogout" role="menuitem">
+                            <i data-lucide="log-out" width="16" height="16" stroke-width="2">
+                            </i>
+                            <span>
+                                Logout
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </li>
+            <li class="navbar-cart-item">
+                <button type="button" class="navbar-cart-button" data-on-click="handleOpenCart" aria-label="Open cart">
+                    <i data-lucide="shopping-bag" width="18" height="18" stroke-width="2">
+                    </i>
+                </button>
+            </li>
+        </ul>
+        <button type="button" class="hamburger" data-on-click="() =&gt; setIsOpen( (current) =&gt; !current )" aria-label="Toggle menu">
+            <span>
+            </span>
+            <span>
+            </span>
+            <span>
+            </span>
+        </button>
+    </nav>
+    <div class="mobile-menu">
+        <a href="index.html" class="navbar-logo" data-on-click="() =&gt; { setIsOpen(false) setIsAccountOpen(false) }">
+            <div class="logo-circle">
+                <img src="images/logo.png" alt="SuzzyRoyal" width="40" height="40" style="object-fit: cover;">
+            </div>
+        </a>
+        <div class="mobile-account-section">
+            <div class="mobile-account-profile">
+                <div class="mobile-account-avatar">
+                    <i data-lucide="user-round" width="20" height="20" stroke-width="2">
+                    </i>
+                </div>
+                <div>
+                    <strong>
+                        Demo Customer
+                    </strong>
+                    <span>
+                        customer@suzzyroyal.test
+                    </span>
+                </div>
+            </div>
+            <div class="mobile-account-actions">
+                <a href="customer/profile.html" data-on-click="() =&gt; setIsOpen(false)">
+                    <i data-lucide="user-round" width="16" height="16" stroke-width="2">
+                    </i>
+                    My Profile
+                </a>
+                <a href="customer/my-orders.html" data-on-click="() =&gt; setIsOpen(false)">
+                    <i data-lucide="package" width="16" height="16" stroke-width="2">
+                    </i>
+                    My Orders
+                </a>
+                <button type="button" class="mobile-account-logout" data-on-click="handleLogout">
+                    <i data-lucide="log-out" width="16" height="16" stroke-width="2">
+                    </i>
+                    Logout
+                </button>
+            </div>
+        </div>
+        <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+            Home
+        </button>
+        <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+            Features
+        </button>
+        <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+            About
+        </button>
+        <button type="button" class="mobile-cart-button" data-on-click="handleOpenCart">
+            <i data-lucide="shopping-bag" width="18" height="18" stroke-width="2">
+            </i>
+            <span>
+                My Cart
+            </span>
+        </button>
+    </div>
+</template>
+<nav class="navbar">
+    <a href="index.html" class="navbar-logo" data-on-click="() =&gt; { setIsOpen(false) setIsAccountOpen(false) }">
+        <div class="logo-circle">
+            <img src="images/logo.png" alt="SuzzyRoyal" width="40" height="40" style="object-fit: cover;">
+        </div>
+    </a>
+    <ul class="navbar-links">
+        <li>
+            <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                Home
+            </button>
+        </li>
+        <li>
+            <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                Features
+            </button>
+        </li>
+        <li>
+            <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                About
+            </button>
+        </li>
+        <li class="navbar-account-item">
+            <a href="customer/login.html" class="navbar-login-button">
+                <i data-lucide="user-round" width="17" height="17" stroke-width="2">
+                </i>
+                <span>
+                    Login
+                </span>
+            </a>
+        </li>
+        <li class="navbar-cart-item">
+            <button type="button" class="navbar-cart-button" data-on-click="handleOpenCart" aria-label="Open cart">
+                <i data-lucide="shopping-bag" width="18" height="18" stroke-width="2">
+                </i>
+            </button>
+        </li>
+    </ul>
+    <button type="button" class="hamburger" data-on-click="() =&gt; setIsOpen( (current) =&gt; !current )" aria-label="Toggle menu">
+        <span>
+        </span>
+        <span>
+        </span>
+        <span>
+        </span>
+    </button>
+</nav>
+<div class="mobile-menu">
+    <a href="index.html" class="navbar-logo" data-on-click="() =&gt; { setIsOpen(false) setIsAccountOpen(false) }">
+        <div class="logo-circle">
+            <img src="images/logo.png" alt="SuzzyRoyal" width="40" height="40" style="object-fit: cover;">
+        </div>
+    </a>
+    <div class="mobile-account-section">
+        <a href="customer/login.html" class="mobile-account-login" data-on-click="() =&gt; setIsOpen(false)">
+            <i data-lucide="user-round" width="19" height="19" stroke-width="2">
+            </i>
+            <span>
+                Customer Login
+            </span>
+            <i data-lucide="log-in" width="15" height="15" stroke-width="2">
+            </i>
+        </a>
+    </div>
+    <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+        Home
+    </button>
+    <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+        Features
+    </button>
+    <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+        About
+    </button>
+    <button type="button" class="mobile-cart-button" data-on-click="handleOpenCart">
+        <i data-lucide="shopping-bag" width="18" height="18" stroke-width="2">
+        </i>
+        <span>
+            My Cart
+        </span>
+    </button>
+</div>
+</div>
+    <div data-component="/customer/components/cart-drawer.html" style="display: contents;">
+<div class="cart-overlay active" data-on-click="closeCart">
+</div>
+<aside class="cart-drawer active">
+    <div class="cart-drawer-header">
+        <div>
+            <span class="cart-drawer-eyebrow">
+                SUZZYROYAL
+            </span>
+            <h2>
+                Your Cart
+            </h2>
+        </div>
+        <button type="button" class="cart-close-button" data-on-click="closeCart" aria-label="Close cart">
+            <i data-lucide="x" width="20" height="20" stroke-width="2">
+            </i>
+        </button>
+    </div>
+    <div class="cart-drawer-content">
+        <div class="cart-items">
+            <article class="cart-item">
+                <div class="cart-item-image">
+                    <img src="images/javadhu.jpg" alt="Suzzy Aroma Javadhu" sizes="90px" unoptimized style="object-fit: cover;">
+                </div>
+                <div class="cart-item-info">
+                    <div class="cart-item-top">
+                        <div>
+                            <h3>
+                                Suzzy Aroma Javadhu
+                            </h3>
+                            <span>
+                                RM
+                                18.90
+                            </span>
+                        </div>
+                        <button type="button" class="cart-remove-button" data-on-click="() =&gt; removeFromCart( item.id )" aria-label="Remove Suzzy Aroma Javadhu">
+                            <i data-lucide="trash2" width="16" height="16" stroke-width="2">
+                            </i>
+                        </button>
+                    </div>
+                    <div class="cart-item-bottom">
+                        <div class="cart-quantity">
+                            <button type="button" data-on-click="() =&gt; decreaseQuantity( item.id )" aria-label="Decrease quantity of Suzzy Aroma Javadhu">
+                                <i data-lucide="minus" width="14" height="14" stroke-width="2">
+                                </i>
+                            </button>
+                            <span>
+                                1
+                            </span>
+                            <button type="button" data-on-click="() =&gt; increaseQuantity( item.id )" aria-label="Increase quantity of Suzzy Aroma Javadhu">
+                                <i data-lucide="plus" width="14" height="14" stroke-width="2">
+                                </i>
+                            </button>
+                        </div>
+                        <strong>
+                            RM
+                            18.90
+                        </strong>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+    <div class="cart-drawer-footer">
+        <button type="button" class="cart-clear-button" data-on-click="clearCart">
+            <i data-lucide="trash2" width="14" height="14" stroke-width="2">
+            </i>
+            Clear Cart
+        </button>
+        <div class="cart-subtotal">
+            <span>
+                Subtotal
+            </span>
+            <strong>
+                RM
+                36.47
+            </strong>
+        </div>
+        <p class="cart-footer-note">
+            Shipping and final total will be calculated during checkout.
+        </p>
+        <button type="button" class="cart-checkout-button" data-on-click="handleCheckout">
+            <span>
+                Checkout
+            </span>
+            <i data-lucide="shopping-bag" width="17" height="17" stroke-width="2">
+            </i>
+        </button>
+    </div>
+</aside>
+</div>
+    <main id="home" style="min-height: 100vh;
+            position: relative;
+            z-index: 1;
+            padding-top: 125px;
+            padding-bottom: 30px;">
+        <div style="text-align: center;
+                padding: 0 20px;">
+            <p class="animate-fade-in-up" style="color: var(--gold);
+                    font-size: 0.9rem;
+                    letter-spacing: 5px;
+                    text-transform: uppercase;
+                    margin-bottom: 10px;">
+                ✦ Premium Home &amp; Altar Cleaning Solution ✦
+            </p>
+            <h1 class="animate-fade-in-up" style="font-family: var(--font-cinzel), serif;
+                    font-size: clamp(3rem, 8vw, 7rem);
+                    font-weight: 900;
+                    line-height: 1.1;
+                    margin-bottom: 10px;
+                    animation-delay: 0.2s;">
+                <span class="text-gradient-gold">
+                    Suzzy Aroma
+                </span>
+            </h1>
+        </div>
+        <div class="cart-toast" role="status" aria-live="polite">
+            <div class="cart-toast-icon">
+                <i data-lucide="check-circle2" width="19" height="19" stroke-width="2">
+                </i>
+            </div>
+            <div class="cart-toast-content">
+                <strong>
+                    Added to cart
+                </strong>
+                <span>
+                </span>
+            </div>
+            <i class="cart-toast-bag" data-lucide="shopping-bag" width="17" height="17" stroke-width="2">
+            </i>
+            <button type="button" class="cart-toast-close" data-on-click="onClose" aria-label="Close notification">
+                <i data-lucide="x" width="14" height="14" stroke-width="2">
+                </i>
+            </button>
+        </div>
+        <section id="products" class="products-section">
+            <div class="products-grid" data-products="">
+            </div>
+            <div data-component="/customer/components/product-card.html" style="display: contents;">
+<template id="product-card-template">
+    <article class="product-card product-card-compact visible">
+        <div class="product-card-image">
+            <img src="images/javadhu.jpg" alt="Suzzy Aroma Javadhu" loading="lazy">
+        </div>
+        <div class="product-card-content">
+            <h3 class="product-card-name">
+                Suzzy Aroma Javadhu
+            </h3>
+            <p class="product-card-description">
+                Premium home and altar cleaning solution with traditional Javadhu fragrance.
+            </p>
+            <div class="product-card-bottom">
+                <div class="product-card-price">
+                    <strong>
+                        RM
+                        18.90
+                    </strong>
+                    <span>
+                        RM
+                        24.90
+                    </span>
+                </div>
+                <button type="button" class="product-card-button" data-on-click="onAddToCart" aria-label="Add Suzzy Aroma Javadhu to cart">
+                    Add to Cart
+                </button>
+            </div>
+        </div>
+    </article>
+</template>
+</div>
+        </section>
+    </main>
+    <div data-component="/customer/components/lab-tested.html" style="display: contents;">
+<section class="lab-section">
+    <div class="lab-container">
+        <div class="lab-badge">
+            <div class="lab-icon">
+                <i data-lucide="flask-conical" width="24" height="24" stroke-width="2.5">
+                </i>
+            </div>
+            <div class="lab-info">
+                <h3>
+                    Lab Tested
+                </h3>
+                <p class="lab-number">
+                    LAB NO: PJ-D/MS/1452/25
+                </p>
+                <p class="lab-certification">
+                    NON ANIMAL CONTAIN &amp; ALCOHOL-FREE
+                </p>
+            </div>
+        </div>
+        <div class="lab-pills-wrapper">
+            <div class="lab-pill">
+                <div class="lab-pill-icon">
+                    <i data-lucide="ban" width="24" height="24" stroke-width="2.5">
+                    </i>
+                </div>
+                <div class="lab-pill-label">
+                    No Beef
+                </div>
+            </div>
+            <div class="lab-pill">
+                <div class="lab-pill-icon">
+                    <i data-lucide="ban" width="24" height="24" stroke-width="2.5">
+                    </i>
+                </div>
+                <div class="lab-pill-label">
+                    No Pork
+                </div>
+            </div>
+            <div class="lab-pill">
+                <div class="lab-pill-icon">
+                    <i data-lucide="ban" width="24" height="24" stroke-width="2.5">
+                    </i>
+                </div>
+                <div class="lab-pill-label">
+                    No Chicken
+                </div>
+            </div>
+            <div class="lab-pill">
+                <div class="lab-pill-icon">
+                    <i data-lucide="ban" width="24" height="24" stroke-width="2.5">
+                    </i>
+                </div>
+                <div class="lab-pill-label">
+                    No Fish
+                </div>
+            </div>
+            <div class="lab-pill">
+                <div class="lab-pill-icon">
+                    <i data-lucide="wine" width="24" height="24" stroke-width="2.5">
+                    </i>
+                </div>
+                <div class="lab-pill-label">
+                    Alcohol Free
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</div>
+    <div data-component="/customer/components/purchase-options.html" style="display: contents;">
+<section id="purchase" class="purchase-section">
+    <div class="section-header">
+        <p class="section-tag">
+            Purchase Options
+        </p>
+        <h2 class="section-title">
+            How to 
+            <span class="gold-text">
+                Buy
+            </span>
+        </h2>
+        <div class="section-line">
+        </div>
+    </div>
+    <div class="purchase-grid">
+        <div class="purchase-card" data-on-click="option.onClick">
+            <div class="purchase-icon">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" fill="#69c9d0">
+                    </path>
+                </svg>
+            </div>
+            <h3 class="purchase-title">
+                TikTok Shop
+            </h3>
+            <p class="purchase-desc">
+                Buy via TikTok Shop at a special price with fast delivery. Get exclusive discounts!
+            </p>
+            <button class="purchase-btn tiktok-btn" data-on-click="(e) =&gt; { e.stopPropagation() option.onClick() }">
+                Buy on TikTok
+            </button>
+        </div>
+        <div class="purchase-card" data-on-click="option.onClick">
+            <div class="purchase-icon">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 2a1 1 0 0 0 0 2h2a1 1 0 1 0 0-2H9z" fill="#d4af37">
+                    </path>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.586 15H18.414a1 1 0 0 0 .993-.883l1.586-9a1 1 0 0 0-.993-1.117H5.586a1 1 0 0 0-.993.883l-1.586 9a1 1 0 0 0 .993 1.117zM6.414 7h11.172l-1.25 7H7.664L6.414 7z" fill="#d4af37">
+                    </path>
+                    <path d="M9 17a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm6 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z" fill="#d4af37">
+                    </path>
+                </svg>
+            </div>
+            <h3 class="purchase-title">
+                Online Purchase
+            </h3>
+            <p class="purchase-desc">
+                Buy directly from our website. Choose products, quantity and checkout easily and safely.
+            </p>
+            <button class="purchase-btn" data-on-click="(e) =&gt; { e.stopPropagation() option.onClick() }">
+                Checkout
+            </button>
+        </div>
+        <div class="purchase-card" data-on-click="option.onClick">
+            <div class="purchase-icon">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413" fill="#25D366">
+                    </path>
+                </svg>
+            </div>
+            <h3 class="purchase-title">
+                WhatsApp
+            </h3>
+            <p class="purchase-desc">
+                Contact us directly via WhatsApp for inquiries and orders. We are here to help!
+            </p>
+            <button class="purchase-btn" data-on-click="(e) =&gt; { e.stopPropagation() option.onClick() }">
+                Chat with Us
+            </button>
+        </div>
+    </div>
+</section>
+</div>
+    <div data-component="/customer/components/product-video.html" style="display: contents;">
+<section id="product-video" class="video-section">
+    <div class="video-container">
+        <div class="section-header">
+            <p class="section-tag">
+                Watch Video
+            </p>
+            <h2 class="section-title">
+                WATCH 
+                <span class="gold-text">
+                    Products
+                </span>
+                 in Action
+            </h2>
+            <div class="section-line">
+            </div>
+        </div>
+        <div class="video-wrapper">
+            <video class="product-video" muted loop playsinline>
+                <source src="media/product-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-controls">
+                <button class="video-btn" data-on-click="togglePlay">
+                    <i data-lucide="play" width="24" height="24" stroke-width="2">
+                    </i>
+                </button>
+                <button class="video-btn" data-on-click="toggleMute">
+                    <i data-lucide="volume-x" width="24" height="24" stroke-width="2">
+                    </i>
+                </button>
+            </div>
+            <div class="video-overlay" data-on-click="togglePlay">
+                <div class="play-button">
+                    <i fill="currentColor" data-lucide="play" width="48" height="48" stroke-width="2">
+                    </i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</div>
+    <div data-component="/customer/components/features.html" style="display: contents;">
+<section id="features" class="features-section">
+    <div class="section-header">
+        <p class="section-tag">
+            Why Choose Us
+        </p>
+        <h2 class="section-title">
+            Features 
+            <span class="gold-text">
+                Javadhu
+            </span>
+        </h2>
+        <div class="section-line">
+        </div>
+    </div>
+    <div class="features-grid">
+        <div class="feature-card visible" style="animation-delay: 0s;">
+            <div class="feature-icon">
+                <i data-lucide="shield-check" width="32" height="32" stroke-width="1.5">
+                </i>
+            </div>
+            <h3 class="feature-title">
+                Pure &amp; Sacred
+            </h3>
+            <p class="feature-desc">
+                Specially formulated for cleansing altars and prayer spaces with natural ingredients.
+            </p>
+        </div>
+        <div class="feature-card visible" style="animation-delay: 0.15s;">
+            <div class="feature-icon">
+                <i data-lucide="leaf" width="32" height="32" stroke-width="1.5">
+                </i>
+            </div>
+            <h3 class="feature-title">
+                100% Natural
+            </h3>
+            <p class="feature-desc">
+                Traditional Aromas ingredients that are safe for family and the environment.
+            </p>
+        </div>
+        <div class="feature-card visible" style="animation-delay: 0.3s;">
+            <div class="feature-icon">
+                <i data-lucide="droplets" width="32" height="32" stroke-width="1.5">
+                </i>
+            </div>
+            <h3 class="feature-title">
+                3,000+ Sprays
+            </h3>
+            <p class="feature-desc">
+                One purchase provides thousands of sprays for long-term use.
+            </p>
+        </div>
+        <div class="feature-card visible" style="animation-delay: 0.44999999999999996s;">
+            <div class="feature-icon">
+                <i data-lucide="home" width="32" height="32" stroke-width="1.5">
+                </i>
+            </div>
+            <h3 class="feature-title">
+                Home &amp; Altar
+            </h3>
+            <p class="feature-desc">
+                Suitable for all surfaces - from sacred altars to household furniture.
+            </p>
+        </div>
+        <div class="feature-card visible" style="animation-delay: 0.6s;">
+            <div class="feature-icon">
+                <i data-lucide="sparkles" width="32" height="32" stroke-width="1.5">
+                </i>
+            </div>
+            <h3 class="feature-title">
+                Luxury Fragrance
+            </h3>
+            <p class="feature-desc">
+                Traditional soothing scent that brings peace to the soul.
+            </p>
+        </div>
+        <div class="feature-card visible" style="animation-delay: 0.75s;">
+            <div class="feature-icon">
+                <i data-lucide="award" width="32" height="32" stroke-width="1.5">
+                </i>
+            </div>
+            <h3 class="feature-title">
+                Premium Quality
+            </h3>
+            <p class="feature-desc">
+                Recognized and trusted by thousands of customers nationwide.
+            </p>
+        </div>
+    </div>
+</section>
+</div>
+    <div data-component="/customer/components/showcase.html" style="display: contents;">
+<section id="about" class="showcase-section">
+    <div class="showcase-wrapper">
+        <div class="showcase-image">
+            <img src="images/showcase.png" alt="Aromas Showcase">
+        </div>
+        <div class="showcase-content">
+            <p class="section-tag">
+                About SuzzyRoyal
+            </p>
+            <h3 class="showcase-title">
+                Tradition 
+                <span class="gold-text">
+                    Meets Modern
+                </span>
+            </h3>
+            <p class="showcase-desc">
+                SuzzyRoyal brings the traditional heritage of aromatic wellness into modern life. Our diverse range of products combines selected natural ingredients with cutting-edge technology to provide pure and effective experiences for every need.
+            </p>
+            <p class="showcase-desc">
+                Each creation is crafted with full dedication to help you maintain purity, tranquility, and well-being in your home and sacred spaces.
+            </p>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="3000">
+                        <span data-count-value>3,000</span>+
+                    </div>
+                    <div class="stat-label">
+                        Sprays
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="10">
+                        <span data-count-value>10</span>K+
+                    </div>
+                    <div class="stat-label">
+                        Customers
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="100">
+                        <span data-count-value>100</span>%
+                    </div>
+                    <div class="stat-label">
+                        Natural
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</div>
+    <div data-component="/customer/components/testimonials.html" style="display: contents;">
+<section id="testimonials" class="testimonials-section">
+    <div class="section-header">
+        <p class="section-tag">
+            Testimonials
+        </p>
+        <h2 class="section-title">
+            What Our 
+            <span class="gold-text">
+                Customers Say
+            </span>
+        </h2>
+        <div class="section-line">
+        </div>
+    </div>
+    <div class="testimonials-carousel">
+        <div class="testimonials-track" style="transform: translateX(-0%);">
+            <div class="testimonial-card-wrapper" style="flex: 0 0 calc(33.333333333333336% - 20px);">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        &quot;
+                        Absolutely amazing product! My home altar feels pure and smells wonderful after using Aromas. Truly worth it!
+                        &quot;
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            SR
+                        </div>
+                        <div>
+                            <div class="testimonial-name">
+                                Dr. Sivagami Rajendran
+                            </div>
+                            <div class="testimonial-role">
+                                Homemaker, Kuala Lumpur
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card-wrapper" style="flex: 0 0 calc(33.333333333333336% - 20px);">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        &quot;
+                        I've tried many products but Aromas is truly different. The fragrance is luxurious and long-lasting. Highly recommended!
+                        &quot;
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            RK
+                        </div>
+                        <div>
+                            <div class="testimonial-name">
+                                Ramesh Krishnan
+                            </div>
+                            <div class="testimonial-role">
+                                Entrepreneur, Petaling Jaya
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card-wrapper" style="flex: 0 0 calc(33.333333333333336% - 20px);">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        &quot;
+                        Premium quality at an affordable price. 3000+ sprays are incredibly economical! I recommend it to everyone.
+                        &quot;
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            MS
+                        </div>
+                        <div>
+                            <div class="testimonial-name">
+                                Dr. Malini Subramaniam
+                            </div>
+                            <div class="testimonial-role">
+                                Doctor, Penang
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card-wrapper" style="flex: 0 0 calc(33.333333333333336% - 20px);">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        &quot;
+                        Extremely satisfied! This product is truly the best for daily use. Fragrant and clean.
+                        &quot;
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            VM
+                        </div>
+                        <div>
+                            <div class="testimonial-name">
+                                Vikneswaran Muthusamy
+                            </div>
+                            <div class="testimonial-role">
+                                IT Professional, Cyberjaya
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card-wrapper" style="flex: 0 0 calc(33.333333333333336% - 20px);">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        &quot;
+                        A truly high-quality product. Perfect for both altar and home use.
+                        &quot;
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            LN
+                        </div>
+                        <div>
+                            <div class="testimonial-name">
+                                Lakshmi Narayanan
+                            </div>
+                            <div class="testimonial-role">
+                                Teacher, Johor Bahru
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card-wrapper" style="flex: 0 0 calc(33.333333333333336% - 20px);">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        &quot;
+                        Fast delivery and excellent product. Definitely will repeat order!
+                        &quot;
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            AR
+                        </div>
+                        <div>
+                            <div class="testimonial-name">
+                                Arunachalam Ramasamy
+                            </div>
+                            <div class="testimonial-role">
+                                Engineer, Shah Alam
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card-wrapper" style="flex: 0 0 calc(33.333333333333336% - 20px);">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        &quot;
+                        The fragrance lingers beautifully in my home. My guests always compliment how fresh it smells!
+                        &quot;
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            MS
+                        </div>
+                        <div>
+                            <div class="testimonial-name">
+                                Meenatchi Sundaram
+                            </div>
+                            <div class="testimonial-role">
+                                Business Owner, Ipoh
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card-wrapper" style="flex: 0 0 calc(33.333333333333336% - 20px);">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="testimonial-text">
+                        &quot;
+                        I love how this product keeps my prayer room peaceful and fragrant. A must-have for every Indian household in Malaysia.
+                        &quot;
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            SP
+                        </div>
+                        <div>
+                            <div class="testimonial-name">
+                                Shanthi Periasamy
+                            </div>
+                            <div class="testimonial-role">
+                                Banker, KLCC
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-controls">
+            <button class="carousel-btn" data-on-click="handlePrev">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M15 18l-6-6 6-6">
+                    </path>
+                </svg>
+            </button>
+            <button class="carousel-btn" data-on-click="handleNext">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 18l6-6-6-6">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </div>
+</section>
+</div>
+    <div data-component="/customer/components/call-to-action.html" style="display: contents;">
+<section id="contact" class="cta-section">
+    <div class="cta-box">
+        <div class="cta-glow">
+        </div>
+        <h2 class="cta-title">
+            Transform Your Home 
+            <span class="gold-text">
+                Today
+            </span>
+        </h2>
+        <p class="cta-desc">
+            Get Aromas Cleaning Liquid and experience true tranquility.
+        </p>
+        <button class="btn-primary" data-on-click="() =&gt; scrollToSection('purchase')">
+            Buy Now
+        </button>
+    </div>
+</section>
+</div>
+    <div data-component="/customer/components/footer.html" style="display: contents;">
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-col">
+            <h4 class="footer-title">
+                SuzzyRoyal
+            </h4>
+            <p class="footer-text">
+                Solution for a clean and pure home. Experience the essence of Javadhu with our premium cleaning products.
+            </p>
+        </div>
+        <div class="footer-col">
+            <h4 class="footer-title">
+                Links
+            </h4>
+            <a href="#home" class="footer-link">
+                Home
+            </a>
+            <a href="#products" class="footer-link">
+                Products
+            </a>
+            <a href="#purchase" class="footer-link">
+                Purchase
+            </a>
+            <a href="#about" class="footer-link">
+                About Us
+            </a>
+        </div>
+        <div class="footer-col">
+            <h4 class="footer-title">
+                Contact
+            </h4>
+            <div class="footer-contact">
+                <i class="footer-icon" data-lucide="mail" width="16" height="16" stroke-width="2">
+                </i>
+                <span>
+                    suzzyaroma@gmail.com
+                </span>
+            </div>
+            <div class="footer-contact">
+                <i class="footer-icon" data-lucide="phone" width="16" height="16" stroke-width="2">
+                </i>
+                <span>
+                    +6018-4672725
+                </span>
+            </div>
+            <div class="footer-contact">
+                <i class="footer-icon" data-lucide="map-pin" width="16" height="16" stroke-width="2">
+                </i>
+                <span>
+                    Kuala Lumpur, Malaysia
+                </span>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4 class="footer-title">
+                Follow Us
+            </h4>
+            <a href="#" class="footer-link">
+                Facebook
+            </a>
+            <a href="#" class="footer-link">
+                Instagram
+            </a>
+            <a href="#" class="footer-link">
+                TikTok
+            </a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>
+            © 2026 SuzzyRoyal. All Rights Reserved.
+        </p>
+    </div>
+    <a class="demo-seller-link" href="admin/login.html">Seller Center</a>
+</footer>
+</div>
+</body>
+</html>

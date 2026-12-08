@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Suzzy Royal</title>
+    <link rel="icon" href="../images/logo.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&amp;family=Cormorant+Garamond:wght@600;700&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="../shared/vendor/lucide.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+    <script src="../data/demo-data.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body data-page="profile">
+    <div data-component="/customer/components/backdrop.html" style="display: contents;">
+<div class="mandala-side mandala-left">
+    <div class="animate-mandala">
+        <svg viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <radialGradient id="goldGradient-left">
+                    <stop offset="0%" style="stop-color: #f4e5b0;
+                            stop-opacity: 0.8px;">
+                    </stop>
+                    <stop offset="50%" style="stop-color: #d4af37;
+                            stop-opacity: 0.5px;">
+                    </stop>
+                    <stop offset="100%" style="stop-color: #b8941f;
+                            stop-opacity: 0.2px;">
+                    </stop>
+                </radialGradient>
+            </defs>
+            <circle cx="100" cy="200" r="95" fill="none" stroke="url(#goldGradient-left)" stroke-width="2">
+            </circle>
+            <circle cx="100" cy="200" r="85" fill="none" stroke="url(#goldGradient-left)" stroke-width="1.5">
+            </circle>
+            <circle cx="100" cy="200" r="75" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </circle>
+            <g fill="url(#goldGradient-left)">
+                <polygon points="100,105 105,115 115,115 107,122 110,132 100,125 90,132 93,122 85,115 95,115">
+                </polygon>
+                <polygon points="100,295 105,285 115,285 107,278 110,268 100,275 90,268 93,278 85,285 95,285">
+                </polygon>
+                <polygon points="10,200 20,205 20,215 27,207 37,210 30,200 37,190 27,193 20,185 20,195">
+                </polygon>
+                <polygon points="190,200 180,205 180,215 173,207 163,210 170,200 163,190 173,193 180,185 180,195">
+                </polygon>
+            </g>
+            <circle cx="100" cy="200" r="60" fill="none" stroke="url(#goldGradient-left)" stroke-width="1.5">
+            </circle>
+            <circle cx="100" cy="200" r="50" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </circle>
+            <circle cx="100" cy="200" r="40" fill="none" stroke="url(#goldGradient-left)" stroke-width="0.8">
+            </circle>
+            <circle cx="100" cy="120" r="3" fill="url(#goldGradient-left)">
+            </circle>
+            <circle cx="100" cy="280" r="3" fill="url(#goldGradient-left)">
+            </circle>
+            <circle cx="20" cy="200" r="3" fill="url(#goldGradient-left)">
+            </circle>
+            <circle cx="180" cy="200" r="3" fill="url(#goldGradient-left)">
+            </circle>
+            <ellipse cx="100" cy="150" rx="8" ry="15" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="100" cy="250" rx="8" ry="15" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="50" cy="200" rx="15" ry="8" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="150" cy="200" rx="15" ry="8" fill="none" stroke="url(#goldGradient-left)" stroke-width="1">
+            </ellipse>
+            <circle cx="100" cy="200" r="20" fill="none" stroke="url(#goldGradient-left)" stroke-width="2">
+            </circle>
+            <circle cx="100" cy="200" r="10" fill="url(#goldGradient-left)">
+            </circle>
+        </svg>
+    </div>
+</div>
+<div class="mandala-side mandala-right">
+    <div class="animate-mandala-reverse">
+        <svg viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <radialGradient id="goldGradient-right">
+                    <stop offset="0%" style="stop-color: #f4e5b0;
+                            stop-opacity: 0.8px;">
+                    </stop>
+                    <stop offset="50%" style="stop-color: #d4af37;
+                            stop-opacity: 0.5px;">
+                    </stop>
+                    <stop offset="100%" style="stop-color: #b8941f;
+                            stop-opacity: 0.2px;">
+                    </stop>
+                </radialGradient>
+            </defs>
+            <circle cx="100" cy="200" r="95" fill="none" stroke="url(#goldGradient-right)" stroke-width="2">
+            </circle>
+            <circle cx="100" cy="200" r="85" fill="none" stroke="url(#goldGradient-right)" stroke-width="1.5">
+            </circle>
+            <circle cx="100" cy="200" r="75" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </circle>
+            <g fill="url(#goldGradient-right)">
+                <polygon points="100,105 105,115 115,115 107,122 110,132 100,125 90,132 93,122 85,115 95,115">
+                </polygon>
+                <polygon points="100,295 105,285 115,285 107,278 110,268 100,275 90,268 93,278 85,285 95,285">
+                </polygon>
+                <polygon points="10,200 20,205 20,215 27,207 37,210 30,200 37,190 27,193 20,185 20,195">
+                </polygon>
+                <polygon points="190,200 180,205 180,215 173,207 163,210 170,200 163,190 173,193 180,185 180,195">
+                </polygon>
+            </g>
+            <circle cx="100" cy="200" r="60" fill="none" stroke="url(#goldGradient-right)" stroke-width="1.5">
+            </circle>
+            <circle cx="100" cy="200" r="50" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </circle>
+            <circle cx="100" cy="200" r="40" fill="none" stroke="url(#goldGradient-right)" stroke-width="0.8">
+            </circle>
+            <circle cx="100" cy="120" r="3" fill="url(#goldGradient-right)">
+            </circle>
+            <circle cx="100" cy="280" r="3" fill="url(#goldGradient-right)">
+            </circle>
+            <circle cx="20" cy="200" r="3" fill="url(#goldGradient-right)">
+            </circle>
+            <circle cx="180" cy="200" r="3" fill="url(#goldGradient-right)">
+            </circle>
+            <ellipse cx="100" cy="150" rx="8" ry="15" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="100" cy="250" rx="8" ry="15" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="50" cy="200" rx="15" ry="8" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </ellipse>
+            <ellipse cx="150" cy="200" rx="15" ry="8" fill="none" stroke="url(#goldGradient-right)" stroke-width="1">
+            </ellipse>
+            <circle cx="100" cy="200" r="20" fill="none" stroke="url(#goldGradient-right)" stroke-width="2">
+            </circle>
+            <circle cx="100" cy="200" r="10" fill="url(#goldGradient-right)">
+            </circle>
+        </svg>
+    </div>
+</div>
+<div style="position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+        pointer-events: none;">
+</div>
+</div>
+    <div data-component="/customer/components/navbar.html" style="display: contents;">
+<template id="navbar-account-template">
+    <nav class="navbar">
+        <a href="../index.html" class="navbar-logo" data-on-click="() =&gt; { setIsOpen(false) setIsAccountOpen(false) }">
+            <div class="logo-circle">
+                <img src="../images/logo.png" alt="SuzzyRoyal" width="40" height="40" style="object-fit: cover;">
+            </div>
+        </a>
+        <ul class="navbar-links">
+            <li>
+                <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                    Home
+                </button>
+            </li>
+            <li>
+                <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                    Features
+                </button>
+            </li>
+            <li>
+                <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                    About
+                </button>
+            </li>
+            <li class="navbar-account-item">
+                <div class="navbar-account">
+                    <button type="button" class="navbar-account-button active" data-on-click="() =&gt; setIsAccountOpen( (current) =&gt; !current )" aria-expanded="true" aria-haspopup="menu">
+                        <span class="navbar-account-avatar">
+                            <i data-lucide="user-round" width="16" height="16" stroke-width="2">
+                            </i>
+                        </span>
+                        <span class="navbar-account-name">
+                            Demo Customer
+                        </span>
+                        <i class="navbar-chevron-open" data-lucide="chevron-down" width="14" height="14" stroke-width="2">
+                        </i>
+                    </button>
+                    <div class="navbar-account-dropdown" role="menu">
+                        <div class="navbar-account-info">
+                            <div class="navbar-dropdown-avatar">
+                                <i data-lucide="user-round" width="19" height="19" stroke-width="2">
+                                </i>
+                            </div>
+                            <div>
+                                <strong>
+                                    Demo Customer
+                                </strong>
+                                <span>
+                                    customer@suzzyroyal.test
+                                </span>
+                            </div>
+                        </div>
+                        <div class="navbar-dropdown-divider">
+                        </div>
+                        <a href="profile.html" class="navbar-dropdown-link" role="menuitem" data-on-click="() =&gt; setIsAccountOpen(false)">
+                            <i data-lucide="user-round" width="16" height="16" stroke-width="2">
+                            </i>
+                            <span>
+                                My Profile
+                            </span>
+                        </a>
+                        <a href="my-orders.html" class="navbar-dropdown-link" role="menuitem" data-on-click="() =&gt; setIsAccountOpen(false)">
+                            <i data-lucide="package" width="16" height="16" stroke-width="2">
+                            </i>
+                            <span>
+                                My Orders
+                            </span>
+                        </a>
+                        <div class="navbar-dropdown-divider">
+                        </div>
+                        <button type="button" class="navbar-dropdown-link navbar-dropdown-logout" data-on-click="handleLogout" role="menuitem">
+                            <i data-lucide="log-out" width="16" height="16" stroke-width="2">
+                            </i>
+                            <span>
+                                Logout
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </li>
+            <li class="navbar-cart-item">
+                <button type="button" class="navbar-cart-button" data-on-click="handleOpenCart" aria-label="Open cart">
+                    <i data-lucide="shopping-bag" width="18" height="18" stroke-width="2">
+                    </i>
+                </button>
+            </li>
+        </ul>
+        <button type="button" class="hamburger" data-on-click="() =&gt; setIsOpen( (current) =&gt; !current )" aria-label="Toggle menu">
+            <span>
+            </span>
+            <span>
+            </span>
+            <span>
+            </span>
+        </button>
+    </nav>
+    <div class="mobile-menu">
+        <a href="../index.html" class="navbar-logo" data-on-click="() =&gt; { setIsOpen(false) setIsAccountOpen(false) }">
+            <div class="logo-circle">
+                <img src="../images/logo.png" alt="SuzzyRoyal" width="40" height="40" style="object-fit: cover;">
+            </div>
+        </a>
+        <div class="mobile-account-section">
+            <div class="mobile-account-profile">
+                <div class="mobile-account-avatar">
+                    <i data-lucide="user-round" width="20" height="20" stroke-width="2">
+                    </i>
+                </div>
+                <div>
+                    <strong>
+                        Demo Customer
+                    </strong>
+                    <span>
+                        customer@suzzyroyal.test
+                    </span>
+                </div>
+            </div>
+            <div class="mobile-account-actions">
+                <a href="profile.html" data-on-click="() =&gt; setIsOpen(false)">
+                    <i data-lucide="user-round" width="16" height="16" stroke-width="2">
+                    </i>
+                    My Profile
+                </a>
+                <a href="my-orders.html" data-on-click="() =&gt; setIsOpen(false)">
+                    <i data-lucide="package" width="16" height="16" stroke-width="2">
+                    </i>
+                    My Orders
+                </a>
+                <button type="button" class="mobile-account-logout" data-on-click="handleLogout">
+                    <i data-lucide="log-out" width="16" height="16" stroke-width="2">
+                    </i>
+                    Logout
+                </button>
+            </div>
+        </div>
+        <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+            Home
+        </button>
+        <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+            Features
+        </button>
+        <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+            About
+        </button>
+        <button type="button" class="mobile-cart-button" data-on-click="handleOpenCart">
+            <i data-lucide="shopping-bag" width="18" height="18" stroke-width="2">
+            </i>
+            <span>
+                My Cart
+            </span>
+        </button>
+    </div>
+</template>
+<nav class="navbar">
+    <a href="../index.html" class="navbar-logo" data-on-click="() =&gt; { setIsOpen(false) setIsAccountOpen(false) }">
+        <div class="logo-circle">
+            <img src="../images/logo.png" alt="SuzzyRoyal" width="40" height="40" style="object-fit: cover;">
+        </div>
+    </a>
+    <ul class="navbar-links">
+        <li>
+            <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                Home
+            </button>
+        </li>
+        <li>
+            <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                Features
+            </button>
+        </li>
+        <li>
+            <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="navbar-link-button">
+                About
+            </button>
+        </li>
+        <li class="navbar-account-item">
+            <a href="login.html" class="navbar-login-button">
+                <i data-lucide="user-round" width="17" height="17" stroke-width="2">
+                </i>
+                <span>
+                    Login
+                </span>
+            </a>
+        </li>
+        <li class="navbar-cart-item">
+            <button type="button" class="navbar-cart-button" data-on-click="handleOpenCart" aria-label="Open cart">
+                <i data-lucide="shopping-bag" width="18" height="18" stroke-width="2">
+                </i>
+            </button>
+        </li>
+    </ul>
+    <button type="button" class="hamburger" data-on-click="() =&gt; setIsOpen( (current) =&gt; !current )" aria-label="Toggle menu">
+        <span>
+        </span>
+        <span>
+        </span>
+        <span>
+        </span>
+    </button>
+</nav>
+<div class="mobile-menu">
+    <a href="../index.html" class="navbar-logo" data-on-click="() =&gt; { setIsOpen(false) setIsAccountOpen(false) }">
+        <div class="logo-circle">
+            <img src="../images/logo.png" alt="SuzzyRoyal" width="40" height="40" style="object-fit: cover;">
+        </div>
+    </a>
+    <div class="mobile-account-section">
+        <a href="login.html" class="mobile-account-login" data-on-click="() =&gt; setIsOpen(false)">
+            <i data-lucide="user-round" width="19" height="19" stroke-width="2">
+            </i>
+            <span>
+                Customer Login
+            </span>
+            <i data-lucide="log-in" width="15" height="15" stroke-width="2">
+            </i>
+        </a>
+    </div>
+    <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+        Home
+    </button>
+    <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+        Features
+    </button>
+    <button type="button" data-on-click="() =&gt; handleNavClick( link.id )" class="mobile-nav-link">
+        About
+    </button>
+    <button type="button" class="mobile-cart-button" data-on-click="handleOpenCart">
+        <i data-lucide="shopping-bag" width="18" height="18" stroke-width="2">
+        </i>
+        <span>
+            My Cart
+        </span>
+    </button>
+</div>
+</div>
+    <div data-component="/customer/components/cart-drawer.html" style="display: contents;">
+<div class="cart-overlay active" data-on-click="closeCart">
+</div>
+<aside class="cart-drawer active">
+    <div class="cart-drawer-header">
+        <div>
+            <span class="cart-drawer-eyebrow">
+                SUZZYROYAL
+            </span>
+            <h2>
+                Your Cart
+            </h2>
+        </div>
+        <button type="button" class="cart-close-button" data-on-click="closeCart" aria-label="Close cart">
+            <i data-lucide="x" width="20" height="20" stroke-width="2">
+            </i>
+        </button>
+    </div>
+    <div class="cart-drawer-content">
+        <div class="cart-items">
+            <article class="cart-item">
+                <div class="cart-item-image">
+                    <img src="../images/javadhu.jpg" alt="Suzzy Aroma Javadhu" sizes="90px" unoptimized style="object-fit: cover;">
+                </div>
+                <div class="cart-item-info">
+                    <div class="cart-item-top">
+                        <div>
+                            <h3>
+                                Suzzy Aroma Javadhu
+                            </h3>
+                            <span>
+                                RM
+                                18.90
+                            </span>
+                        </div>
+                        <button type="button" class="cart-remove-button" data-on-click="() =&gt; removeFromCart( item.id )" aria-label="Remove Suzzy Aroma Javadhu">
+                            <i data-lucide="trash2" width="16" height="16" stroke-width="2">
+                            </i>
+                        </button>
+                    </div>
+                    <div class="cart-item-bottom">
+                        <div class="cart-quantity">
+                            <button type="button" data-on-click="() =&gt; decreaseQuantity( item.id )" aria-label="Decrease quantity of Suzzy Aroma Javadhu">
+                                <i data-lucide="minus" width="14" height="14" stroke-width="2">
+                                </i>
+                            </button>
+                            <span>
+                                1
+                            </span>
+                            <button type="button" data-on-click="() =&gt; increaseQuantity( item.id )" aria-label="Increase quantity of Suzzy Aroma Javadhu">
+                                <i data-lucide="plus" width="14" height="14" stroke-width="2">
+                                </i>
+                            </button>
+                        </div>
+                        <strong>
+                            RM
+                            18.90
+                        </strong>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+    <div class="cart-drawer-footer">
+        <button type="button" class="cart-clear-button" data-on-click="clearCart">
+            <i data-lucide="trash2" width="14" height="14" stroke-width="2">
+            </i>
+            Clear Cart
+        </button>
+        <div class="cart-subtotal">
+            <span>
+                Subtotal
+            </span>
+            <strong>
+                RM
+                36.47
+            </strong>
+        </div>
+        <p class="cart-footer-note">
+            Shipping and final total will be calculated during checkout.
+        </p>
+        <button type="button" class="cart-checkout-button" data-on-click="handleCheckout">
+            <span>
+                Checkout
+            </span>
+            <i data-lucide="shopping-bag" width="17" height="17" stroke-width="2">
+            </i>
+        </button>
+    </div>
+</aside>
+</div>
+    <main class="customer-profile-page">
+        <div class="customer-profile-container">
+            <div class="profile-page-header">
+                <span class="profile-eyebrow">
+                    MY ACCOUNT
+                </span>
+                <h1>
+                    Customer Profile
+                </h1>
+                <p>
+                    Manage your personal information and delivery address.
+                </p>
+            </div>
+            <section class="profile-summary-card">
+                <div class="profile-summary-avatar">
+                    <i data-lucide="user-round" width="28" height="28" stroke-width="2">
+                    </i>
+                </div>
+                <div class="profile-summary-info">
+                    <h2>
+                        Demo Customer
+                    </h2>
+                    <p>
+                        customer@suzzyroyal.test
+                    </p>
+                    <span>
+                        <i data-lucide="shield-check" width="13" height="13" stroke-width="2">
+                        </i>
+                        Customer Account
+                    </span>
+                </div>
+            </section>
+            <form data-on-submit="handleSubmit" class="profile-form">
+                <section class="profile-card">
+                    <div class="profile-card-heading">
+                        <div class="profile-heading-icon">
+                            <i data-lucide="user-round" width="19" height="19" stroke-width="2">
+                            </i>
+                        </div>
+                        <div>
+                            <h2>
+                                Personal Information
+                            </h2>
+                            <p>
+                                Your basic customer information.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile-form-grid">
+                        <div class="profile-field">
+                            <label for="profile-name">
+                                Full Name
+                            </label>
+                            <input id="profile-name" type="text" value="" data-on-change="(event) =&gt; handleChange( 'name', event.target.value )" autocomplete="name" required>
+                        </div>
+                        <div class="profile-field">
+                            <label for="profile-phone">
+                                Phone Number
+                            </label>
+                            <input id="profile-phone" type="tel" value="" data-on-change="(event) =&gt; handleChange( 'phone', event.target.value )" autocomplete="tel" required>
+                        </div>
+                        <div class="profile-field profile-field-full">
+                            <label for="profile-email">
+                                Email Address
+                            </label>
+                            <input id="profile-email" type="email" value="customer@suzzyroyal.test" disabled>
+                            <small>
+                                Email address cannot be changed from this page.
+                            </small>
+                        </div>
+                    </div>
+                </section>
+                <section class="profile-card">
+                    <div class="profile-card-heading">
+                        <div class="profile-heading-icon">
+                            <i data-lucide="map-pin" width="19" height="19" stroke-width="2">
+                            </i>
+                        </div>
+                        <div>
+                            <h2>
+                                Delivery Address
+                            </h2>
+                            <p>
+                                This address will be used during checkout.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="profile-form-grid">
+                        <div class="profile-field">
+                            <label for="address-label">
+                                Address Label
+                            </label>
+                            <input id="address-label" type="text" value="Home" data-on-change="(event) =&gt; handleChange( 'label', event.target.value )" placeholder="Home">
+                        </div>
+                        <div class="profile-field">
+                            <label for="recipient-name">
+                                Recipient Name
+                            </label>
+                            <input id="recipient-name" type="text" value="" data-on-change="(event) =&gt; handleChange( 'recipient_name', event.target.value )" autocomplete="name" required>
+                        </div>
+                        <div class="profile-field">
+                            <label for="address-phone">
+                                Contact Number
+                            </label>
+                            <input id="address-phone" type="tel" value="" data-on-change="(event) =&gt; handleChange( 'address_phone', event.target.value )" autocomplete="tel" required>
+                        </div>
+                        <div class="profile-field profile-field-full">
+                            <label for="address-line-1">
+                                Address Line 1
+                            </label>
+                            <input id="address-line-1" type="text" value="" data-on-change="(event) =&gt; handleChange( 'address_line_1', event.target.value )" autocomplete="address-line1" placeholder="House number and street name" required>
+                        </div>
+                        <div class="profile-field profile-field-full">
+                            <label for="address-line-2">
+                                Address Line 2
+                            </label>
+                            <input id="address-line-2" type="text" value="" data-on-change="(event) =&gt; handleChange( 'address_line_2', event.target.value )" autocomplete="address-line2" placeholder="Apartment, unit, taman, etc. (optional)">
+                        </div>
+                        <div class="profile-field">
+                            <label for="postcode">
+                                Postcode
+                            </label>
+                            <input id="postcode" type="text" inputmode="numeric" value="" data-on-change="(event) =&gt; handleChange( 'postcode', event.target.value )" autocomplete="postal-code" placeholder="e.g. 50000" required>
+                        </div>
+                        <div class="profile-field">
+                            <label for="city">
+                                City
+                            </label>
+                            <input id="city" type="text" value="" data-on-change="(event) =&gt; handleChange( 'city', event.target.value )" autocomplete="address-level2" placeholder="e.g. Kuala Lumpur" required>
+                        </div>
+                        <div class="profile-field">
+                            <label for="state">
+                                State
+                            </label>
+                            <select id="state" data-on-change="(event) =&gt; handleChange( 'state', event.target.value )" autocomplete="address-level1" required>
+                                <option value="">
+                                    Select state
+                                </option>
+                                <option value="Johor">
+                                    Johor
+                                </option>
+                                <option value="Kedah">
+                                    Kedah
+                                </option>
+                                <option value="Kelantan">
+                                    Kelantan
+                                </option>
+                                <option value="Melaka">
+                                    Melaka
+                                </option>
+                                <option value="Negeri Sembilan">
+                                    Negeri Sembilan
+                                </option>
+                                <option value="Pahang">
+                                    Pahang
+                                </option>
+                                <option value="Penang">
+                                    Penang
+                                </option>
+                                <option value="Perak">
+                                    Perak
+                                </option>
+                                <option value="Perlis">
+                                    Perlis
+                                </option>
+                                <option value="Sabah">
+                                    Sabah
+                                </option>
+                                <option value="Sarawak">
+                                    Sarawak
+                                </option>
+                                <option value="Selangor">
+                                    Selangor
+                                </option>
+                                <option value="Terengganu">
+                                    Terengganu
+                                </option>
+                                <option value="Kuala Lumpur">
+                                    Kuala Lumpur
+                                </option>
+                                <option value="Labuan">
+                                    Labuan
+                                </option>
+                                <option value="Putrajaya">
+                                    Putrajaya
+                                </option>
+                            </select>
+                        </div>
+                        <div class="profile-field">
+                            <label for="country">
+                                Country
+                            </label>
+                            <input id="country" type="text" value="Malaysia" readonly>
+                        </div>
+                    </div>
+                </section>
+                <div class="profile-save-area">
+                    <button type="submit" class="profile-save-button">
+                        <i data-lucide="save" width="17" height="17" stroke-width="2">
+                        </i>
+                        Save Changes
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

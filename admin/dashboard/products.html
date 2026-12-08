@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Products | Suzzy Royal</title>
+    <link rel="icon" href="../../images/logo.png">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../../shared/vendor/lucide.min.js" defer></script>
+    <script src="../../data/demo-data.js" defer></script>
+    <script src="../script.js" defer></script>
+</head>
+<body data-page="dashboard/products">
+    <div class="min-h-screen bg-[#f5f5f5]">
+        <div data-component="/admin/components/sidebar.html" style="display: contents;">
+<aside class="fixed inset-y-0 left-0 z-50 flex w-60 flex-col border-r border-gray-200 bg-white transition-transform duration-200 lg:translate-x-0 -translate-x-full">
+    <div class="flex h-16 items-center justify-between border-b border-gray-100 px-5">
+        <div>
+            <h1 class="text-[17px] font-bold text-gray-900">
+                Suzzy Royal
+            </h1>
+            <p class="text-[10px] font-medium uppercase tracking-[0.16em] text-amber-600">
+                Seller Center
+            </p>
+        </div>
+        <button type="button" data-on-click="onClose" class="text-gray-500 lg:hidden">
+            <i data-lucide="x" width="20" height="20" stroke-width="2">
+            </i>
+        </button>
+    </div>
+    <nav class="flex-1 overflow-y-auto px-3 py-4">
+        <div class="space-y-1">
+            <a href="../dashboard.html" data-on-click="onClose" class="flex items-center gap-3 rounded-md px-3 py-2.5 text-sm transition bg-amber-50 font-medium text-amber-700">
+                <i data-lucide="house" width="18" height="18" stroke-width="2">
+                </i>
+                Home
+            </a>
+            <div>
+                <button type="button" data-on-click="() =&gt; toggleMenu(item.name)" class="flex w-full items-center justify-between rounded-md px-3 py-2.5 text-sm transition text-gray-600 hover:bg-gray-100">
+                    <span class="flex items-center gap-3">
+                        <i data-lucide="shopping-bag" width="18" height="18" stroke-width="2">
+                        </i>
+                        <span class="font-medium">
+                            Orders
+                        </span>
+                    </span>
+                    <i class="transition-transform rotate-180" data-lucide="chevron-down" width="15" height="15" stroke-width="2">
+                    </i>
+                </button>
+                <div class="ml-9 mt-1 space-y-1">
+                    <a href="orders.html" data-on-click="onClose" class="block rounded-md px-3 py-2 text-[13px] transition text-gray-500 hover:bg-gray-50 hover:text-gray-900">
+                        Manage Orders
+                    </a>
+                    <a href="orders/returns.html" data-on-click="onClose" class="block rounded-md px-3 py-2 text-[13px] transition text-gray-500 hover:bg-gray-50 hover:text-gray-900">
+                        Returns
+                    </a>
+                </div>
+            </div>
+            <div>
+                <button type="button" data-on-click="() =&gt; toggleMenu(item.name)" class="flex w-full items-center justify-between rounded-md px-3 py-2.5 text-sm transition text-gray-600 hover:bg-gray-100">
+                    <span class="flex items-center gap-3">
+                        <i data-lucide="package" width="18" height="18" stroke-width="2">
+                        </i>
+                        <span class="font-medium">
+                            Products
+                        </span>
+                    </span>
+                    <i class="transition-transform rotate-180" data-lucide="chevron-down" width="15" height="15" stroke-width="2">
+                    </i>
+                </button>
+                <div class="ml-9 mt-1 space-y-1">
+                    <a href="products.html" data-on-click="onClose" class="block rounded-md px-3 py-2 text-[13px] transition text-gray-500 hover:bg-gray-50 hover:text-gray-900">
+                        Manage Products
+                    </a>
+                    <a href="products/new.html" data-on-click="onClose" class="block rounded-md px-3 py-2 text-[13px] transition text-gray-500 hover:bg-gray-50 hover:text-gray-900">
+                        Add New Product
+                    </a>
+                    <a href="products/inventory.html" data-on-click="onClose" class="block rounded-md px-3 py-2 text-[13px] transition text-gray-500 hover:bg-gray-50 hover:text-gray-900">
+                        Inventory
+                    </a>
+                </div>
+            </div>
+            <a href="customers.html" data-on-click="onClose" class="flex items-center gap-3 rounded-md px-3 py-2.5 text-sm transition text-gray-600 hover:bg-gray-100 hover:text-gray-950">
+                <i data-lucide="users" width="18" height="18" stroke-width="2">
+                </i>
+                Customers
+            </a>
+            <div>
+                <button type="button" data-on-click="() =&gt; toggleMenu(item.name)" class="flex w-full items-center justify-between rounded-md px-3 py-2.5 text-sm transition text-gray-600 hover:bg-gray-100">
+                    <span class="flex items-center gap-3">
+                        <i data-lucide="circle-dollar-sign" width="18" height="18" stroke-width="2">
+                        </i>
+                        <span class="font-medium">
+                            Finance
+                        </span>
+                    </span>
+                    <i class="transition-transform" data-lucide="chevron-down" width="15" height="15" stroke-width="2">
+                    </i>
+                </button>
+            </div>
+            <a href="settings.html" data-on-click="onClose" class="flex items-center gap-3 rounded-md px-3 py-2.5 text-sm transition text-gray-600 hover:bg-gray-100 hover:text-gray-950">
+                <i data-lucide="settings" width="18" height="18" stroke-width="2">
+                </i>
+                Settings
+            </a>
+        </div>
+    </nav>
+    <div class="border-t border-gray-100 p-3">
+        <button type="button" data-on-click="handleLogout" class="flex w-full items-center gap-3 rounded-md px-3 py-2.5 text-sm text-gray-600 transition hover:bg-red-50 hover:text-red-600">
+            <i data-lucide="log-out" width="18" height="18" stroke-width="2">
+            </i>
+            Logout
+        </button>
+    </div>
+</aside>
+</div>
+        <div class="min-h-screen lg:ml-60">
+            <div data-component="/admin/components/topbar.html" style="display: contents;">
+<header class="sticky top-0 z-30 flex h-16 items-center border-b border-gray-200 bg-white px-4 lg:px-6">
+    <button type="button" data-on-click="onMenuClick" class="mr-3 rounded-md p-2 text-gray-500 hover:bg-gray-100 lg:hidden">
+        <i data-lucide="menu" width="20" height="20" stroke-width="2">
+        </i>
+    </button>
+    <div class="hidden w-full max-w-md items-center rounded-md bg-gray-100 px-3 md:flex">
+        <i class="text-gray-400" data-lucide="search" width="17" height="17" stroke-width="2">
+        </i>
+        <input type="text" placeholder="Search orders, products..." class="w-full bg-transparent px-3 py-2 text-sm text-gray-900 outline-none placeholder:text-gray-400">
+    </div>
+    <div class="ml-auto flex items-center gap-2">
+        <button type="button" class="relative rounded-md p-2.5 text-gray-500 transition hover:bg-gray-100 hover:text-gray-900">
+            <i data-lucide="bell" width="19" height="19" stroke-width="2">
+            </i>
+            <span class="absolute right-2 top-2 h-2 w-2 rounded-full bg-red-500">
+            </span>
+        </button>
+        <div class="mx-2 h-7 w-px bg-gray-200">
+        </div>
+        <button type="button" class="flex items-center gap-3 rounded-md px-2 py-1.5 hover:bg-gray-100">
+            <div class="flex h-8 w-8 items-center justify-center rounded-full bg-gray-900 text-xs font-semibold text-white">
+                D
+            </div>
+            <div class="hidden text-left sm:block">
+                <p class="max-w-36 truncate text-sm font-medium text-gray-900">
+                    Demo Admin
+                </p>
+                <p class="text-[11px] capitalize text-gray-500">
+                    admin
+                </p>
+            </div>
+            <i class="hidden text-gray-400 sm:block" data-lucide="chevron-down" width="14" height="14" stroke-width="2">
+            </i>
+        </button>
+    </div>
+</header>
+</div>
+            <main class="min-h-[calc(100vh-64px)] w-full p-4 sm:p-5 md:p-6 lg:p-8">
+                <div class="w-full">
+                    <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                        <div>
+                            <h1 class="text-2xl font-semibold tracking-tight text-gray-950">
+                                Manage Products
+                            </h1>
+                            <p class="mt-1 text-sm text-gray-500">
+                                Manage your products, pricing, stock and availability.
+                            </p>
+                        </div>
+                        <a href="products/new.html" class="inline-flex h-10 items-center justify-center gap-2 rounded-md bg-gray-950 px-4 text-sm font-medium text-white transition hover:bg-gray-800">
+                            <i data-lucide="plus" width="17" height="17" stroke-width="2">
+                            </i>
+                            Add Product
+                        </a>
+                    </div>
+                    <div class="mt-6 overflow-hidden rounded-lg border border-gray-200 bg-white">
+                        <div class="border-b border-gray-200 px-5">
+                            <div class="flex gap-7 overflow-x-auto">
+                                <button type="button" data-on-click="onClick" class="relative whitespace-nowrap py-4 text-sm transition font-medium text-gray-950">
+                                    All
+                                    <span class="ml-1.5 text-xs text-gray-600">
+                                        1
+                                    </span>
+                                    <span class="absolute inset-x-0 bottom-0 h-0.5 bg-gray-950">
+                                    </span>
+                                </button>
+                                <button type="button" data-on-click="onClick" class="relative whitespace-nowrap py-4 text-sm transition text-gray-500 hover:text-gray-900">
+                                    Active
+                                    <span class="ml-1.5 text-xs text-gray-400">
+                                        1
+                                    </span>
+                                </button>
+                                <button type="button" data-on-click="onClick" class="relative whitespace-nowrap py-4 text-sm transition text-gray-500 hover:text-gray-900">
+                                    Inactive
+                                    <span class="ml-1.5 text-xs text-gray-400">
+                                        0
+                                    </span>
+                                </button>
+                                <button type="button" data-on-click="onClick" class="relative whitespace-nowrap py-4 text-sm transition text-gray-500 hover:text-gray-900">
+                                    Draft
+                                    <span class="ml-1.5 text-xs text-gray-400">
+                                        0
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-3 border-b border-gray-200 p-4 sm:flex-row sm:items-center">
+                            <div class="relative w-full max-w-md">
+                                <i class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" data-lucide="search" width="17" height="17" stroke-width="2">
+                                </i>
+                                <input type="search" value="" data-on-change="(event) =&gt; setSearch( event.target.value )" placeholder="Search product name or SKU" class="h-10 w-full rounded-md border border-gray-300 bg-white pl-10 pr-3 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-gray-500">
+                            </div>
+                            <div class="flex items-center gap-3 sm:ml-auto">
+                                <span class="text-xs text-gray-500">
+                                    1
+                                    product
+                                </span>
+                                <button type="button" data-on-click="() =&gt; loadProducts(true)" class="inline-flex h-10 items-center gap-2 rounded-md border border-gray-300 bg-white px-3 text-sm font-medium text-gray-700 transition hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-50">
+                                    <i class="" data-lucide="refresh-cw" width="16" height="16" stroke-width="2">
+                                    </i>
+                                    <span class="hidden sm:inline">
+                                        Refresh
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full min-w-237.5 border-collapse">
+                                <thead>
+                                    <tr class="border-b border-gray-200 bg-gray-50/80">
+                                        <th class="px-5 py-3 text-xs font-medium uppercase tracking-wide text-gray-500 text-left">
+                                            Product
+                                        </th>
+                                        <th class="px-5 py-3 text-xs font-medium uppercase tracking-wide text-gray-500 text-left">
+                                            SKU
+                                        </th>
+                                        <th class="px-5 py-3 text-xs font-medium uppercase tracking-wide text-gray-500 text-left">
+                                            Price
+                                        </th>
+                                        <th class="px-5 py-3 text-xs font-medium uppercase tracking-wide text-gray-500 text-left">
+                                            Stock
+                                        </th>
+                                        <th class="px-5 py-3 text-xs font-medium uppercase tracking-wide text-gray-500 text-left">
+                                            Status
+                                        </th>
+                                        <th class="px-5 py-3 text-xs font-medium uppercase tracking-wide text-gray-500 text-right">
+                                            Action
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gray-100 transition last:border-b-0 hover:bg-gray-50/70">
+                                        <td class="px-5 py-4">
+                                            <div class="flex items-center gap-3">
+                                                <div class="h-12 w-12 shrink-0 overflow-hidden rounded-md border border-gray-200 bg-gray-50">
+                                                    <img src="../../images/javadhu.jpg" alt="Suzzy Aroma Javadhu" class="h-full w-full object-cover">
+                                                </div>
+                                                <div class="min-w-0">
+                                                    <p class="max-w-75 truncate text-sm font-medium text-gray-900">
+                                                        Suzzy Aroma Javadhu
+                                                    </p>
+                                                    <p class="mt-1 text-xs text-gray-400">
+                                                        Product ID:
+                                                        93117
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="px-5 py-4">
+                                            <span class="text-sm text-gray-600">
+                                                SR-JAV
+                                            </span>
+                                        </td>
+                                        <td class="px-5 py-4">
+                                            <div>
+                                                <p class="text-sm font-medium text-gray-900">
+                                                    RM 18.90
+                                                </p>
+                                                <p class="mt-0.5 text-xs text-gray-400 line-through">
+                                                    RM 24.90
+                                                </p>
+                                            </div>
+                                        </td>
+                                        <td class="px-5 py-4">
+                                            <span class="text-sm text-gray-700">
+                                                50
+                                            </span>
+                                        </td>
+                                        <td class="px-5 py-4">
+                                            <span class="inline-flex rounded-full px-2.5 py-1 text-xs font-medium capitalize bg-green-50 text-green-700">
+                                                active
+                                            </span>
+                                        </td>
+                                        <td class="px-5 py-4 text-right">
+                                            <div class="flex items-center justify-end gap-2">
+                                                <a href="products/edit.html?id=93117" class="inline-flex h-8 items-center justify-center rounded-md border border-gray-300 bg-white px-3 text-xs font-medium text-gray-700 transition hover:border-gray-400 hover:bg-gray-50 hover:text-gray-950">
+                                                    Edit
+                                                </a>
+                                                <button type="button" data-on-click="() =&gt; onDelete(product)" class="inline-flex h-8 items-center justify-center gap-1.5 rounded-md border border-red-200 bg-white px-3 text-xs font-medium text-red-600 transition hover:border-red-300 hover:bg-red-50">
+                                                    <i data-lucide="trash2" width="14" height="14" stroke-width="2">
+                                                    </i>
+                                                    Delete
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

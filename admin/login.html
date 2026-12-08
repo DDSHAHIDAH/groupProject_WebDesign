@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Suzzy Royal</title>
+    <link rel="icon" href="../images/logo.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="../shared/vendor/lucide.min.js" defer></script>
+    <script src="../data/demo-data.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body data-page="login">
+    <main class="flex min-h-screen items-center justify-center bg-neutral-950 px-6">
+        <div class="w-full max-w-md rounded-2xl border border-neutral-800 bg-neutral-900 p-8 shadow-2xl">
+            <div class="mb-8">
+                <p class="text-sm font-medium uppercase tracking-[0.2em] text-amber-400">
+                    Suzzy Royal
+                </p>
+                <h1 class="mt-2 text-3xl font-semibold text-white">
+                    Admin Login
+                </h1>
+                <p class="mt-2 text-sm text-neutral-400">
+                    Sign in to manage your store.
+                </p>
+            </div>
+            <form data-on-submit="handleSubmit" class="space-y-5">
+                <div>
+                    <label for="email" class="mb-2 block text-sm text-neutral-300">
+                        Email
+                    </label>
+                    <input id="email" type="email" required autocomplete="email" value="" data-on-change="(event) =&gt; setEmail(event.target.value)" placeholder="admin@example.com" class="w-full rounded-lg border border-neutral-700 bg-neutral-950 px-4 py-3 text-white outline-none transition focus:border-amber-400">
+                </div>
+                <div>
+                    <label for="password" class="mb-2 block text-sm text-neutral-300">
+                        Password
+                    </label>
+                    <input id="password" type="password" required autocomplete="current-password" value="" data-on-change="(event) =&gt; setPassword(event.target.value)" placeholder="••••••••" class="w-full rounded-lg border border-neutral-700 bg-neutral-950 px-4 py-3 text-white outline-none transition focus:border-amber-400">
+                </div>
+                <button type="submit" class="w-full rounded-lg bg-amber-400 px-4 py-3 font-semibold text-black transition hover:bg-amber-300 disabled:cursor-not-allowed disabled:opacity-50">
+                    Sign In
+                </button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
